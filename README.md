@@ -49,6 +49,42 @@ Vision
 
 Our vision is to make intelligent digital business management accessible to small merchants by reducing manual work and simplifying everyday financial recordkeeping.
 
+Innovation and Novelty
+
+Viyabari AI introduces a Trust-First Intelligent Khata approach that combines multimodal AI, transaction verification and offline-first business management.
+
+Key Innovations
+
+1. Multimodal Transaction Intelligence
+
+Accepts voice recordings and handwritten ledger photographs to convert unstructured merchant inputs into structured digital transactions.
+
+2. Cross-Input Transaction Verification
+
+Compares information extracted from multiple inputs, identifies discrepancies and requests merchant confirmation before recording transactions.
+
+3. Confidence-Aware Data Extraction
+
+Highlights uncertain OCR and speech recognition results instead of silently accepting potentially incorrect information.
+
+4. Offline-First Business Memory
+
+Supports essential transaction recording without continuous internet access and provides controlled synchronization when connectivity returns.
+
+5. Explainable Repayment Intelligence
+
+Analyses historical payment patterns to generate understandable payment insights.
+
+6. Relationship-Aware Communication
+
+Generates editable, multilingual payment reminders with different communication tones while keeping the merchant in control.
+
+Our Differentiation
+
+The central innovation is not simply digitizing a paper ledger. It is creating a system that understands merchant inputs, cross-checks extracted information, communicates uncertainty and maintains reliable business records.
+
+These features represent the proposed innovation roadmap. Implementation and validation will be documented as development progresses.
+
 Project Status
 
 Hackathon Project – Development and Prototyping Stage.
