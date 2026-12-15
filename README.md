@@ -85,6 +85,21 @@ The central innovation is not simply digitizing a paper ledger. It is creating a
 
 These features represent the proposed innovation roadmap. Implementation and validation will be documented as development progresses.
 
+Mobile-First Innovation
+
+Viyabari AI is designed as a mobile-first intelligent business assistant, using smartphone capabilities as its primary interaction layer.
+
+Smartphone-Centric Capabilities
+
+- Camera-Based Intelligence: Capture handwritten ledger entries and convert them into structured digital records.
+- Voice-Based Interaction: Record purchases, payments and customer transactions through spoken commands.
+- On-Device Data Storage: Maintain essential business records locally for offline accessibility.
+- Intelligent Synchronization: Synchronize locally recorded transactions when connectivity becomes available.
+- Mobile Notifications: Deliver merchant-approved payment reminders and business alerts.
+- Multilingual Interaction: Enable merchants to interact with the application in supported regional languages.
+
+The smartphone is not merely an access device; it is the primary interface for capturing, processing and managing everyday merchant activities.
+
 Project Status
 
 Hackathon Project – Development and Prototyping Stage.
